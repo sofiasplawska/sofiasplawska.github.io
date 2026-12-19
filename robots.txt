@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://sofiasplawska.github.io/sitemap.xml
